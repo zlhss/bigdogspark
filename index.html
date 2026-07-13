@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>大狗挑战</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app" data-phase="idle">
+      <section class="stage" aria-label="大狗挑战">
+        <img
+          id="dogImage"
+          class="dog-image"
+          src="./cd354cc64bdda81e14bcf616d72d749d1560313106.png"
+          alt="微笑的大狗"
+        />
+
+        <div class="shade"></div>
+
+        <div class="hud" aria-live="polite">
+          <div class="meter">
+            <span id="timeLeft" class="meter-value">5.0</span>
+            <span class="meter-label">秒</span>
+          </div>
+          <div class="meter">
+            <span id="dogCount" class="meter-value">0</span>
+            <span class="meter-label">次大狗</span>
+          </div>
+        </div>
+
+        <div class="controls">
+          <p id="statusText" class="status">准备开始</p>
+          <p id="speechText" class="speech" aria-live="polite"></p>
+          <div class="actions">
+            <button id="startButton" class="primary" type="button">开始挑战</button>
+            <button id="manualButton" class="secondary is-hidden" type="button">加一次</button>
+            <button id="soundButton" class="secondary is-hidden" type="button">播放声音</button>
+            <button id="resetButton" class="secondary is-hidden" type="button">再来一次</button>
+          </div>
+          <p id="resultText" class="result"></p>
+        </div>
+      </section>
+
+      <img
+        class="preload"
+        src="./cd0f0a55b35814bc17abf8ab9c17cbab3546955112253811.png"
+        alt=""
+        aria-hidden="true"
+      />
+      <video
+        id="dogMedia"
+        class="media-only"
+        preload="auto"
+        playsinline
+        src="./叫_大狗叫自用音效%20-%20Original.mp4"
+        aria-hidden="true"
+      ></video>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
